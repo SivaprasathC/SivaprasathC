@@ -102,14 +102,6 @@ fun_fact: "I debug with print statements and I'm not ashamed 🐛"
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/SivaprasathC">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SivaprasathC&repo=SivaprasathC&theme=tokyonight&border_color=6C63FF&border_radius=12" alt="SensAI" />
-</a>
-
-</div>
-
 ### 🧠 SensAI — AI-Powered Learning Management System
 > `React.js` `FastAPI` `OpenAI API` `PostgreSQL`
 
@@ -190,16 +182,6 @@ A role-based inventory management system with:
 
 ---
 
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=SivaprasathC&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
 ## 📜 Certifications
 
 <div align="center">
@@ -208,34 +190,6 @@ A role-based inventory management system with:
 ![Linux](https://img.shields.io/badge/Linux_Fundamentals-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
 
 </div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SivaprasathC/SivaprasathC/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SivaprasathC/SivaprasathC/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/SivaprasathC/SivaprasathC/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
-> 💡 *Set up the snake animation by adding the [Platane/snk](https://github.com/Platane/snk) GitHub Action to your profile repo.*
-
----
-
-## 📊 Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-```text
-🕐 Coming soon — integrate WakaTime for live coding stats!
-```
-<!--END_SECTION:waka-->
-
-> 💡 *Set up [WakaTime](https://wakatime.com) + [waka-readme-stats](https://github.com/anmol098/waka-readme-stats) for automatic updates.*
 
 ---
 
