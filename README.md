@@ -161,12 +161,7 @@ A role-based inventory management system with:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SivaprasathC&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9&ring_color=6C63FF" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=SivaprasathC&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak"/>
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SivaprasathC&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
+<img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=SivaprasathC&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak"/>
 
 </div>
 
